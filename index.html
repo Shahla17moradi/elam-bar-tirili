@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اعلام بار تریلی</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f5f6f8;
+      color: #222;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 18px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 25px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      color: #d1d5db;
+      font-size: 14px;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 700px;
+      margin: 20px auto;
+    }
+
+    .search-box {
+      background: white;
+      padding: 18px;
+      border-radius: 16px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    .search-box h2 {
+      margin-top: 0;
+      font-size: 19px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 13px;
+      margin: 7px 0;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #16a34a;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+
+    .section-title {
+      margin: 25px 0 12px;
+      font-size: 20px;
+    }
+
+    .bar {
+      background: white;
+      border-radius: 15px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .bar h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .bar p {
+      margin: 7px 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #15803d;
+      padding: 5px 9px;
+      border-radius: 8px;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .add-bar {
+      background: #2563eb;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🚛 اعلام بار تریلی</h1>
+    <p>سامانه جستجو و اعلام بار برای رانندگان و باربری‌ها</p>
+  </header>
+
+  <div class="container">
+
+    <div class="search-box">
+      <h2>🔎 جستجوی بار</h2>
+
+      <input type="text" placeholder="مبدأ را وارد کنید">
+
+      <input type="text" placeholder="مقصد را وارد کنید">
+
+      <select>
+        <option>نوع بار را انتخاب کنید</option>
+        <option>سیمان</option>
+        <option>میلگرد</option>
+        <option>مواد غذایی</option>
+        <option>محصولات کشاورزی</option>
+        <option>بار صنعتی</option>
+        <option>سایر</option>
+      </select>
+
+      <button>جستجوی بار</button>
+    </div>
+
+    <h2 class="section-title">📦 بارهای جدید</h2>
+
+    <div class="bar">
+      <span class="badge">بار آزاد</span>
+      <h3>تهران ← مشهد</h3>
+      <p>📦 نوع بار: سیمان</p>
+      <p>⚖️ وزن: ۲۲ تن</p>
+      <p>💰 کرایه: توافقی</p>
+      <button>مشاهده جزئیات</button>
+    </div>
+
+    <div class="bar">
+      <span class="badge">بار آزاد</span>
+      <h3>اصفهان ← تهران</h3>
+      <p>📦 نوع بار: میلگرد</p>
+      <p>⚖️ وزن: ۲۴ تن</p>
+      <p>💰 کرایه: توافقی</p>
+      <button>مشاهده جزئیات</button>
+    </div>
+
+    <button class="add-bar">➕ اعلام بار جدید</button>
+
+  </div>
+
+</body>
+</html>
